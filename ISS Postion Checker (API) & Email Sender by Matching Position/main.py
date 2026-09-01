@@ -6,8 +6,8 @@ from datetime import datetime
 
 MY_LAT = 51.507351 # Your latitude
 MY_LANG = -0.127758 # Your longitude
-MY_EMAIL = "malitariq5324@gmail.com"
-MY_KEY = "lvjjebtvwymwrgyt"
+MY_EMAIL = "yourEmail@gmail.com"
+MY_KEY = "YOUR_SECRET_GOOGLE_KEY"
 iss_latitude = 0.0
 iss_longitude = 0.0
 
@@ -73,7 +73,7 @@ def send_email():
         connection.starttls()
         connection.login(user=MY_EMAIL,password=MY_KEY)
         connection.sendmail(from_addr=MY_EMAIL,
-                            to_addrs="buttdon5324@gmail.com",
+                            to_addrs="senderEmail@gmail.com",
                             msg=f"Subject:Look Up\n\nThe ISS is above you in the sky.")
 # ---------------------------- MainLoop ------------------------------- #
 while 2>0:
